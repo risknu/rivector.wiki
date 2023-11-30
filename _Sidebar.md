@@ -1,0 +1,26 @@
+- **Info**
+    - [How it Works and Why It's Fast](https://github.com/risknu/rivector/wiki#how-it-works-and-why-its-fast)
+- **Constructor**
+    - [Constructor](https://github.com/risknu/rivector/wiki/documentation#constructor)
+- **Getter Methods**
+    - [Getter Method](https://github.com/risknu/rivector/wiki/documentation#getter-methods)
+- **Methods**
+    - [set](https://github.com/risknu/rivector/wiki/documentation#set-method)
+    - [equals](https://github.com/risknu/rivector/wiki/documentation#equals)
+    - [clamp_magnitude](https://github.com/risknu/rivector/wiki/documentation#clamp_magnitude-method)
+    - [distance](https://github.com/risknu/rivector/wiki/documentation#distance-method)
+    - [lerp_unclamped](https://github.com/risknu/rivector/wiki/documentation#lerp_unclamped-method)
+    - [max](https://github.com/risknu/rivector/wiki/documentation#max-method)
+    - [min](https://github.com/risknu/rivector/wiki/documentation#min-method)
+    - [perpendicular](https://github.com/risknu/rivector/wiki/documentation#perpendicular-method)
+    - [move_towards](https://github.com/risknu/rivector/wiki/documentation#move_towards-method)
+    - [reflect](https://github.com/risknu/rivector/wiki/documentation#reflect-method)
+    - [scale](https://github.com/risknu/rivector/wiki/documentation#scale-method)
+    - [signed_angle](https://github.com/risknu/rivector/wiki/documentation#signed_angle-method)
+    - [smooth_damp](https://github.com/risknu/rivector/wiki/documentation#smooth_damp-method)
+    - [to_list](https://github.com/risknu/rivector/wiki/documentation#to_list-method)
+    - [sqrmagnitude](https://github.com/risknu/rivector/wiki/documentation#sqrmagnitude-method)
+    - [magnitude](https://github.com/risknu/rivector/wiki/documentation#magnitude-method)
+    - [normalized](https://github.com/risknu/rivector/wiki/documentation#normalized-method)
+    - [dot](https://github.com/risknu/rivector/wiki/documentation#dot-method)
+    - [angle](https://github.com/risknu/rivector/wiki/documentation#angle-method)
